@@ -11,3 +11,8 @@ Quick links:
 * Github repo (this): https://github.com/michaeln-cal/w266-text-summarize 
 * Project instructions: https://github.com/datasci-w266/2017-fall-main/tree/master/project  
 
+Related work referenced for this project:
+
+* "Neural Machine Translation (seq2seq) Tutorial" https://github.com/tensorflow/nmt
+* ACL 2017 paper "Get To The Point: Summarization with Pointer-Generator Networks" source repository  https://github.com/abisee/pointer-generator
+* Google's tensorflow "Sequence-to-Sequence with Attention Model for Text Summarization" https://github.com/tensorflow/models/tree/master/research/textsum
