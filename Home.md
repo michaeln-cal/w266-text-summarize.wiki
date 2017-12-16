@@ -15,4 +15,5 @@ Related repositories referenced for this project:
 
 * "Neural Machine Translation (seq2seq) Tutorial" https://github.com/tensorflow/nmt
 * ACL 2017 paper "Get To The Point: Summarization with Pointer-Generator Networks" source repository  https://github.com/abisee/pointer-generator
+    * Pre-processing the CNN/DailyMail data set: https://github.com/abisee/cnn-dailymail
 * Google's tensorflow "Sequence-to-Sequence with Attention Model for Text Summarization" https://github.com/tensorflow/models/tree/master/research/textsum
