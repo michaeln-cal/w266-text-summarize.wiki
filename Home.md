@@ -1,3 +1,9 @@
+
+[Final project report (pdf)](https://github.com/michaeln-cal/w266-text-summarize/blob/master/docs/w266-project-final-report.pdf)
+
+    * [Final report (google-doc)](https://goo.gl/s4DmeE)
+    * [Presentation (google-slides)](https://goo.gl/NUka4s)
+
 Quick links: 
 
 * Work-in-progress project document (notes/references/datasets): https://goo.gl/WvyTX5 
